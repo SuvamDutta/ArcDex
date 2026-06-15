@@ -11,12 +11,14 @@
   },
   "dependencies": {
     "ethers": "^6.12.1",
+    "firebase": "^12.14.0",
     "lightweight-charts": "^5.2.0",
     "lucide-react": "^0.378.0",
     "playwright": "^1.60.0",
     "puppeteer": "^25.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
+    "socket.io-client": "^4.8.3",
     "zustand": "^4.5.2"
   },
   "devDependencies": {
